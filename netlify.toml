@@ -28,17 +28,6 @@
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
 
-# Enable gzip compression
-[[headers]]
-  for = "*.css"
-  [headers.values]
-    Content-Encoding = "gzip"
-
-[[headers]]
-  for = "*.js"
-  [headers.values]
-    Content-Encoding = "gzip"
-
 # Form handling (if using Netlify Forms)
 [build.environment]
   NODE_VERSION = "18"
