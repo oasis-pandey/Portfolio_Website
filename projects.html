@@ -1,1 +1,244 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Explore Oasis Pandey’s ChoreChamp, Budget Basket, and Sudoku software projects."><meta name="author" content="Oasis Pandey"><meta name="theme-color" content="#f7f8f4"><title>Projects | Oasis Pandey</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles/main.css"><script src="js/main.js" defer></script></head><body><a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html">Oasis<span>.</span> Pandey</a><button class="menu-button" type="button" aria-controls="primary-nav" aria-expanded="false">Menu</button><nav class="nav" id="primary-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page">Projects</a><a href="approach.html">Approach</a><a href="contact.html">Contact</a></nav></div></header><main id="main"><div class="wrap page-hero"><p class="eyebrow">Projects</p><h1>Work with a reason behind it.</h1><p class="lead">These projects explore three kinds of problems: shared responsibilities, everyday buying decisions, and computational puzzles. Each one taught me something different about building for a real use case.</p></div><section class="section alt"><div class="wrap"><article class="feature"><img src="assets/choreChamp.jpg" alt="Screenshot representing ChoreChamp" loading="lazy"><div><p class="eyebrow">Selected project</p><h2>ChoreChamp</h2><p class="lead">A shared chore system with a little more motivation.</p><p>ChoreChamp is a full-stack app for groups that need a simple way to organize household responsibilities. The project uses a gamified approach to make progress visible and give users a reason to keep up with recurring tasks. I worked with React on the interface and Node.js, Express, and MongoDB on the server side. Building the app pushed me to think through authentication, data relationships, and how a shared task changes state for different users.</p><p><span class="tag">React · Node.js · Express · MongoDB</span></p><a class="text-link" href="https://github.com/oasis-pandey/ChoreChamp" target="_blank" rel="noopener noreferrer">View the code ↗</a></div></article><article class="feature"><img src="assets/budgetBasket.jpg" alt="Screenshot representing Budget Basket" loading="lazy"><div><p class="eyebrow">Selected project</p><h2>Budget Basket</h2><p class="lead">An easier starting point for comparing grocery prices.</p><p>Budget Basket grew from a familiar question: where can I find the items I need at a better price? Created for TXST Hackacat Nano 2024, the project uses Python and Selenium to gather shopping information and an OpenAI API integration to suggest searches. Our team built it under a hackathon deadline, so we had to decide quickly which parts of the idea mattered most. The experience taught me how useful a focused prototype can be, even when a larger product would require more work.</p><p><span class="tag">Python · Selenium · OpenAI API</span></p><a class="text-link" href="https://github.com/madmax-10/Budget-Basket" target="_blank" rel="noopener noreferrer">View the code ↗</a></div></article><article class="feature"><img src="assets/sudokuSolver.jpg" alt="Screenshot representing Sudoku Generator & Solver" loading="lazy"><div><p class="eyebrow">Selected project</p><h2>Sudoku Generator & Solver</h2><p class="lead">A puzzle project built around careful algorithm design.</p><p>This C++ project generates Sudoku puzzles at configurable difficulty levels and solves them using backtracking and the minimum remaining values heuristic. I was interested in how a small change in search strategy can affect the work needed to reach a solution. The project gave me room to practice modular code, reason about constraints, and document the choices behind an algorithm. It also reminded me that a good technical explanation is part of a good project.</p><p><span class="tag">C++ · Backtracking · Algorithms</span></p><a class="text-link" href="https://github.com/oasis-pandey/SudokuProject/tree/main/SudokuProject" target="_blank" rel="noopener noreferrer">View the code ↗</a></div></article></div></section><section class="section"><div class="wrap prose"><h2>What ties this work together</h2><p>I begin with a concrete question, then choose tools that fit the question. A household app needs reliable shared data; a shopping prototype needs useful information quickly; a puzzle solver needs a thoughtful search strategy. Across all three, I keep returning to clarity: the result should be understandable to the person using it and maintainable by the person building it.</p><a class="button" href="contact.html">Talk about a project</a></div></section></main><footer class="footer"><div class="wrap footer-inner"><div><a class="brand" href="index.html" style="color:white">Oasis<span>.</span> Pandey</a><p>Thoughtful software for everyday life.</p><p>© 2026 Oasis Pandey</p></div><nav class="footer-links" aria-label="Footer navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="approach.html">Approach</a><a href="contact.html">Contact</a></nav></div></footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Software engineering case studies by Oasis Pandey: ChoreChamp, Budget Basket, and Sudoku Generator & Solver.">
+  <meta name="author" content="Oasis Pandey">
+  <meta name="theme-color" content="#ffffff">
+  <title>Projects · Oasis Pandey</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles/main.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-avatar" src="assets/oasis-pandey.jpg" alt="Oasis Pandey">
+        <span class="brand-text">
+          <span class="brand-name">Oasis Pandey</span>
+          <span class="brand-sub">CS &amp; Full-Stack Developer</span>
+        </span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-controls="nav-wrap" aria-expanded="false">Menu</button>
+
+      <div class="nav-wrap" id="nav-wrap">
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="projects.html" aria-current="page">Projects</a>
+          <a class="nav-link" href="approach.html">Approach</a>
+          <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
+        <a class="header-cta" href="assets/Oasis-Pandey-Resume.pdf" download>Résumé ↓</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-wrap">
+    <div class="topbar-meta">
+      <span class="crumb">Index / <strong>Projects</strong></span>
+      <span class="crumb">Case studies covering architecture, trade-offs &amp; lessons learned</span>
+    </div>
+
+    <section class="panel page-intro">
+      <span class="mono-kicker">Project Archive</span>
+      <h1>Systems built for distinct constraints.</h1>
+      <p class="lead">
+        Every project here started with a practical constraint: coordinating shared work across multiple users,
+        aggregating retail pricing under a tight hackathon clock, or minimizing search branches in a C++ solver.
+      </p>
+    </section>
+
+    <div class="filter-bar" role="group" aria-label="Filter projects by category">
+      <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All Work (3)</button>
+      <button class="filter-btn" type="button" data-filter="fullstack" aria-pressed="false">Full-Stack Web</button>
+      <button class="filter-btn" type="button" data-filter="automation" aria-pressed="false">Automation &amp; AI</button>
+      <button class="filter-btn" type="button" data-filter="algorithms" aria-pressed="false">Algorithms &amp; C++</button>
+    </div>
+
+    <section class="dossier-stack" aria-label="Project case studies">
+      <article class="panel dossier" data-category="fullstack">
+        <div class="dossier-head">
+          <span class="dossier-id">CASE STUDY 01 · FULL-STACK WEB APPLICATION</span>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/oasis-pandey/ChoreChamp" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+        </div>
+        <div class="dossier-body">
+          <div class="dossier-media">
+            <img src="assets/choreChamp.jpg" alt="ChoreChamp dashboard preview" loading="lazy">
+            <div class="dossier-caption">React · Node.js · Express · MongoDB</div>
+          </div>
+          <div class="dossier-content">
+            <h2>ChoreChamp</h2>
+            <p class="dossier-subtitle">Shared household coordination with visible accountability.</p>
+            <div class="dossier-points">
+              <div class="dossier-point">
+                <h3>01 / The Problem</h3>
+                <p>
+                  Roommates and shared households rarely fail to finish chores because nobody knows how to clean—they
+                  fail because ownership is vague and reminders turn into friction. Static to-do lists don’t solve
+                  shared accountability.
+                </p>
+              </div>
+              <div class="dossier-point">
+                <h3>02 / Engineering Execution</h3>
+                <p>
+                  I built a full-stack application with React on the client and a REST API powered by Node.js,
+                  Express, and MongoDB. Designing group membership, authentication, and task completion states forced
+                  me to model clear relationships between users, households, and recurring schedules so every member
+                  sees synchronized progress.
+                </p>
+              </div>
+              <div class="dossier-point">
+                <h3>03 / What I Learned</h3>
+                <p>
+                  Lightweight feedback loops—like progress points and clear completion histories—make routine tasks
+                  feel collaborative rather than punitive, while clean API contracts keep UI state predictable.
+                </p>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag accent">React</li>
+              <li class="tag">Node.js</li>
+              <li class="tag">Express</li>
+              <li class="tag">MongoDB</li>
+              <li class="tag">Authentication</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel dossier" data-category="automation">
+        <div class="dossier-head">
+          <span class="dossier-id">CASE STUDY 02 · 1ST PLACE TXST HACKACAT NANO 2024</span>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/madmax-10/Budget-Basket" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+        </div>
+        <div class="dossier-body">
+          <div class="dossier-media">
+            <img src="assets/budgetBasket.jpg" alt="Budget Basket price comparison interface" loading="lazy">
+            <div class="dossier-caption">Python · Selenium · OpenAI API · End-to-End Automation</div>
+          </div>
+          <div class="dossier-content">
+            <h2>Budget Basket</h2>
+            <p class="dossier-subtitle">Automated grocery price comparison built under hackathon constraints.</p>
+            <div class="dossier-points">
+              <div class="dossier-point">
+                <h3>01 / The Problem</h3>
+                <p>
+                  Checking staple grocery prices across multiple retailer websites by hand is tedious, especially for
+                  college students trying to stretch a weekly food budget. Shoppers also search inconsistently when
+                  product names vary across stores.
+                </p>
+              </div>
+              <div class="dossier-point">
+                <h3>02 / Engineering Execution</h3>
+                <p>
+                  Our team built an end-to-end Python pipeline using Selenium to gather real-time pricing data across
+                  retailers and integrated the OpenAI API to generate dynamic search suggestions and normalize user
+                  queries. Under a strict hackathon deadline, we prioritized fast feedback and reliable scraping flows.
+                </p>
+              </div>
+              <div class="dossier-point">
+                <h3>03 / What I Learned</h3>
+                <p>
+                  Winning TXST Hackacat Nano 2024 reinforced how valuable rapid scoping is: shipping a focused,
+                  working workflow end-to-end beats over-engineering half-finished features.
+                </p>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag accent">Python</li>
+              <li class="tag">Selenium</li>
+              <li class="tag">OpenAI API</li>
+              <li class="tag">Web Scraping</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <article class="panel dossier" data-category="algorithms">
+        <div class="dossier-head">
+          <span class="dossier-id">CASE STUDY 03 · ALGORITHMS &amp; SYSTEMS IN C++</span>
+          <a class="btn btn-secondary btn-sm" href="https://github.com/oasis-pandey/SudokuProject/tree/main/SudokuProject" target="_blank" rel="noopener noreferrer">View Repository ↗</a>
+        </div>
+        <div class="dossier-body">
+          <div class="dossier-media">
+            <img src="assets/sudokuSolver.jpg" alt="Sudoku Generator and Solver output preview" loading="lazy">
+            <div class="dossier-caption">C++ · Backtracking · Minimum Remaining Values (MRV)</div>
+          </div>
+          <div class="dossier-content">
+            <h2>Sudoku Generator &amp; Solver</h2>
+            <p class="dossier-subtitle">Constraint satisfaction and search-space pruning in modular C++.</p>
+            <div class="dossier-points">
+              <div class="dossier-point">
+                <h3>01 / The Problem</h3>
+                <p>
+                  A naive backtracking solver explores thousands of unnecessary branches on dense puzzles, and
+                  randomly removing clues without uniqueness checks can produce invalid or ambiguous boards.
+                </p>
+              </div>
+              <div class="dossier-point">
+                <h3>02 / Engineering Execution</h3>
+                <p>
+                  I implemented a modular C++ generator and solver pairing classic recursive backtracking with the
+                  Minimum Remaining Values (MRV) heuristic—always branching next on the empty cell with the fewest
+                  legal candidates. Difficulty levels are configurable, and solver performance is benchmarked directly.
+                </p>
+              </div>
+              <div class="dossier-point">
+                <h3>03 / What I Learned</h3>
+                <p>
+                  Small improvements in variable ordering dramatically reduce recursive work. Documenting the
+                  algorithm’s invariants and trade-offs made the codebase much easier to test and explain.
+                </p>
+              </div>
+            </div>
+            <ul class="tag-list">
+              <li class="tag accent">C++</li>
+              <li class="tag">Backtracking</li>
+              <li class="tag">MRV Heuristic</li>
+              <li class="tag">Benchmarking</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <section class="dark-banner" aria-labelledby="synthesis-heading">
+      <h2 id="synthesis-heading">The common thread across all three builds</h2>
+      <p>
+        Whether the stack is React and MongoDB, Python and Selenium, or C++ heuristics, I treat every project as a
+        problem of clarity: understand the user or constraint first, keep the architecture modular, and leave clear
+        documentation behind so the system stays understandable after launch.
+      </p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="approach.html">Read My Engineering Approach →</a>
+        <a class="btn btn-secondary" href="contact.html">Discuss a Project</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Oasis Pandey</strong>
+        <span>© 2026 Oasis Pandey · Texas State University · San Marcos, TX</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="approach.html">Approach</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://github.com/oasis-pandey" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/oasis-pandey/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
